@@ -1,0 +1,27 @@
+{
+  "name": "unipay-paypay",
+  "version": "1.0.0",
+  "description": "Reusable PayPay payment gateway SDK for Node.js applications",
+  "main": "index.js",
+  "type": "commonjs",
+  "keywords": [
+    "paypay",
+    "payment-gateway",
+    "checkout",
+    "payment-sdk",
+    "plugin"
+  ],
+  "scripts": {
+    "example": "node example/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@paypayopa/paypayopa-sdk-node": "2.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  },
+  "license": "Apache-2.0"
+}
