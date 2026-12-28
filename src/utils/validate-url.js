@@ -4,7 +4,7 @@ function validateUrl(value) {
   try {
     parsed = new URL(value);
   } catch {
-    throw new Error("Invalid redirect URL");
+        throw new Error("Invalid redirect URL. Set PAYMENT_RETURN_URL in .env");
   }
 
   if (parsed.protocol !== "https:") {
@@ -14,4 +14,4 @@ function validateUrl(value) {
   return parsed.toString();
 }
 
-module.exports = validateUrl;
+export default validateUrl;

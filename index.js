@@ -1,16 +1,11 @@
-const loadConfig = require("./src/config");
+import express from "express";
 
-const PayPayProvider = require("./src/providers/paypay");
-const PaymentGateway = require("./src/core/gateway");
+import orderRoutes from "./order.routes.js";
+import paymentRoutes from "./payment.routes.js";
 
-function createPayPayGateway(options = {}) {
-  const config = loadConfig(options);
+const router = express.Router();
 
-  const provider = new PayPayProvider(config);
+router.use("/orders", orderRoutes);
+router.use("/payments", paymentRoutes);
 
-  return new PaymentGateway(provider);
-}
-
-module.exports = {
-  createPayPayGateway
-};
+export default router;

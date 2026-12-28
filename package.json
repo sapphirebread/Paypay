@@ -1,27 +1,22 @@
 {
-  "name": "unipay-paypay",
+  "name": "paypay-nodejs",
   "version": "1.0.0",
-  "description": "Reusable PayPay payment gateway SDK for Node.js applications",
-  "main": "index.js",
-  "type": "commonjs",
-  "keywords": [
-    "paypay",
-    "payment-gateway",
-    "checkout",
-    "payment-sdk",
-    "plugin"
-  ],
+  "description": "PayPay QR payment integration for Node.js (Express, MVC layout, MongoDB)",
+  "main": "server.js",
+  "type": "module",
   "scripts": {
-    "example": "node example/server.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
     "test": "node --test"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19"
   },
   "dependencies": {
     "@paypayopa/paypayopa-sdk-node": "2.2.0",
     "dotenv": "^16.4.7",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "mongoose": "^9.13.6"
   },
   "license": "Apache-2.0"
 }
