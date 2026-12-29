@@ -1,7 +1,7 @@
-const crypto = require("crypto");
+import crypto from "node:crypto";
 
-const PayPayClient = require("./client");
-const validatePayment = require("./validator");
+import PayPayClient from "./client.js";
+import validatePayment from "./validator.js";
 
 class PayPayProvider {
   constructor(config) {
@@ -72,4 +72,4 @@ class PayPayProvider {
   }
 }
 
-module.exports = PayPayProvider;
+export default PayPayProvider;

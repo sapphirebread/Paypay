@@ -21,13 +21,11 @@ into websites and applications.
 
 ## Installation
 
-npm install unipay-paypay
+npm install paypay-nodejs
 
 ## Configuration
 
-const {
-  createPayPayGateway
-} = require("unipay-paypay");
+import { createPayPayGateway } from "paypay-nodejs";
 
 const gateway = createPayPayGateway({
   apiKey: process.env.PAYPAY_API_KEY,

@@ -2,11 +2,11 @@
   "name": "paypay-nodejs",
   "version": "1.0.0",
   "description": "PayPay QR payment integration for Node.js (Express, MVC layout, MongoDB)",
-  "main": "server.js",
+  "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
+    "start": "node example/server.js",
+    "dev": "node --watch example/server.js",
     "test": "node --test"
   },
   "engines": {

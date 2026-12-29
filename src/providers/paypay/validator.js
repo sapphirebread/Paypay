@@ -1,4 +1,4 @@
-const validateUrl = require("../../utils/validate-url");
+import validateUrl from "../../utils/validate-url.js";
 
 function validatePayment(details) {
   if (!details || typeof details !== "object") {
@@ -41,4 +41,4 @@ function validatePayment(details) {
   };
 }
 
-module.exports = validatePayment;
+export default validatePayment;

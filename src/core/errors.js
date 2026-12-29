@@ -7,6 +7,6 @@ class UniPayError extends Error {
   }
 }
 
-module.exports = {
+export {
   UniPayError
 };

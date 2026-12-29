@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
-import Order from "../models/order.model.js";
-import Payment from "../models/payment.model.js";
+import Order from "../src/models/order.model.js";
+import Payment from "../src/models/payment.model.js";
 
 async function connectDB(uri = process.env.MONGODB_URI) {
   if (!uri) {

@@ -1,8 +1,8 @@
 import "dotenv/config";
 
-import app from "./app.js";
-import { connectDB } from "./database/db.js";
-import { configurePayPay } from "./utils/paypay.js";
+import app from "../app.js";
+import { connectDB } from "../databases/db.js";
+import { configurePayPay } from "../src/utils/paypay.js";
 
 async function start() {
   configurePayPay({

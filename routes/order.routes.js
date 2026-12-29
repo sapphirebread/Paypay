@@ -1,6 +1,6 @@
 import express from "express";
 
-import * as orderController from "../controllers/order.controller.js";
+import * as orderController from "../src/controllers/order.controllers.js";
 
 const router = express.Router();
 

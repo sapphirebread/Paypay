@@ -1,6 +1,6 @@
 import express from "express";
 
-import * as paymentController from "../controllers/payment.controller.js";
+import * as paymentController from "../src/controllers/payment.controller.js";
 
 const router = express.Router();
 

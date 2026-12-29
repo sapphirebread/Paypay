@@ -1,4 +1,4 @@
-const PAYPAY = require("@paypayopa/paypayopa-sdk-node");
+import PAYPAY from "@paypayopa/paypayopa-sdk-node";
 
 class PayPayClient {
   constructor(config) {
@@ -57,4 +57,4 @@ class PayPayClient {
 
 PayPayClient.configured = false;
 
-module.exports = PayPayClient;
+export default PayPayClient;

@@ -1,7 +1,9 @@
-const test = require("node:test");
-const assert = require("node:assert/strict");
+import test from "node:test";
+import assert from "node:assert/strict";
 
-const PaymentGateway = require("../../../../../../gateway");
+import { createPayPayGateway } from "../index.js";
+import PaymentGateway from "../src/core/gateway.js";
+import app from "../app.js";
 
 test("Gateway creates a payment", async () => {
 
@@ -47,4 +49,15 @@ test("Gateway requires a provider", () => {
     /Payment provider is required/
   );
 
-}); 
+});
+
+test("Express app and routes load", () => {
+  assert.equal(typeof app, "function");
+});
+
+test("PayPay gateway factory validates credentials", () => {
+  assert.throws(
+    () => createPayPayGateway(),
+    /PayPay API credentials are required/
+  );
+});

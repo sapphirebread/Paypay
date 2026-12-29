@@ -19,4 +19,4 @@ function loadConfig(options = {}) {
   });
 }
 
-module.exports = loadConfig;
+export default loadConfig;
